@@ -1,0 +1,19 @@
+COMPANY CUSTOMER SUPPORT POLICIES
+
+1. ORDER STATUS
+Customers can check their order status using their Order ID. Standard delivery takes 3–7 business days.
+
+2. REFUND POLICY
+Customers can request a refund within 7 days of receiving their product. The product must be unused and in its original condition.
+
+3. RETURN POLICY
+Products can be returned within 7 days of delivery. Customers must provide their order ID and reason for return.
+
+4. DAMAGED PRODUCTS
+If a product arrives damaged, customers must report the issue within 48 hours of delivery. They may request a replacement or refund.
+
+5. PAYMENT ISSUES
+If a payment is deducted but the order is not confirmed, customers should wait 24 hours. If the issue continues, they should contact customer support.
+
+6. TECHNICAL ISSUES
+Customers experiencing website or application issues should try restarting the application and checking their internet connection. If the issue persists, they can create a support ticket.
