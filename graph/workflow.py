@@ -23,8 +23,11 @@ def build_workflow():
 
     # Connect nodes
     workflow.add_edge(START, "classifier")
-    workflow.add_edge("classifier", "retrieval")
+    workflow.add_edge(START, "retrieval")
+
+    workflow.add_edge("classifier", "resolution")
     workflow.add_edge("retrieval", "resolution")
+
     workflow.add_edge("resolution", "action")
     workflow.add_edge("action", "response")
     workflow.add_edge("response", END)

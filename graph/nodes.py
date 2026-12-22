@@ -8,6 +8,7 @@ from agents.response import generate_response
 
 
 def classifier_node(state: CustomerSupportState):
+    print("Classifier started")
     start = time.time()
     category = classify_query(state["customer_query"])
     end = time.time()
@@ -17,6 +18,7 @@ def classifier_node(state: CustomerSupportState):
     }
 
 def retrieval_node(state: CustomerSupportState):
+    print("Retrieval started")
     start = time.time()
     context = retrieve_information(state["customer_query"])
     end = time.time()

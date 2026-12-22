@@ -5,20 +5,34 @@ vector_store = create_vector_store()
 
 def retrieve_information(customer_query):
 
-    results = vector_store.similarity_search(
+    if not customer_query or not customer_query.strip():
+        return ""
+
+    results = vector_store.similarity_search_with_relevance_scores(
         customer_query,
-        k=2
+        k=4
     )
 
     retrieved_context = []
     seen = set()
 
-    for result in results:
+    relevance_threshold = 0.35
 
-        content = result.page_content.strip()
+    for document, score in results:
 
-        if content not in seen:
+        if score < relevance_threshold:
+            continue
+
+        content = document.page_content.strip()
+
+        normalized_content = " ".join(content.lower().split())
+
+        if content and normalized_content not in seen:
+
             retrieved_context.append(content)
-            seen.add(content)
+            seen.add(normalized_content)
+
+    if not retrieved_context:
+        return ""
 
     return "\n\n".join(retrieved_context)
